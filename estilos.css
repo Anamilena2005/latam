@@ -1,0 +1,13 @@
+﻿body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f9; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+.card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); width: 500px; border-top: 8px solid #1b365d; }
+h2 { color: #1b365d; text-align: center; margin-bottom: 25px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+.form-group { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+input, select { padding: 12px; border: 1px solid #d1d8e0; border-radius: 8px; font-size: 14px; transition: all 0.3s; }
+input:focus, select:focus { border-color: #e6192e; outline: none; box-shadow: 0 0 5px rgba(230, 25, 46, 0.2); }
+.full-width { grid-column: span 2; }
+.checkbox-group { grid-column: span 2; display: flex; align-items: center; gap: 10px; font-size: 14px; color: #4b6584; }
+button { width: 100%; padding: 15px; background-color: #e6192e; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; text-transform: uppercase; transition: background 0.3s; margin-top: 10px; }
+button:hover { background-color: #b31424; }
+#resultado { margin-top: 25px; padding: 20px; border-radius: 10px; border: 2px dashed #1b365d; background-color: #f9fbff; display: none; position: relative; }
+.ticket-header { color: #e6192e; font-weight: bold; border-bottom: 1px solid #eee; margin-bottom: 10px; padding-bottom: 5px; }
+.total-pay { font-size: 20px; color: #1b365d; text-align: right; margin-top: 15px; }

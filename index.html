@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LATAM Airlines - Tiquete Electrónico</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="card">
+        <h2>✈️ Registro de Viajero LATAM</h2>
+        <div class="form-group">
+            <input type="text" id="id" placeholder="Identificación / ID">
+            <input type="number" id="edad" placeholder="Edad">
+            <input type="text" id="nombre" placeholder="Nombres">
+            <input type="text" id="apellido" placeholder="Apellidos">
+            <input type="email" id="email" class="full-width" placeholder="Correo Electrónico (Email)">
+            
+            <select id="origen">
+                <option value="Bogotá">Bogotá D.C. (BOG)</option>
+            </select>
+            <select id="destino">
+                <option value="">-- Seleccione Destino --</option>
+                <option value="Leticia">Leticia (AMZ)</option>
+                <option value="Medellin">Medellín (MDE)</option>
+                <option value="Cali">Cali (CLO)</option>
+            </select>
+
+            <input type="number" id="peso" placeholder="Peso Equipaje (Kg)">
+            <select id="nacionalidad">
+                <option value="COP">Colombiano (Pesos)</option>
+                <option value="USD">Extranjero (Dólares)</option>
+                <option value="EUR">Extranjero (Euros)</option>
+            </select>
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="embarazo">
+                <label>¿Pasajera en estado de embarazo?</label>
+            </div>
+        </div>
+        <button onclick="generarTiquete()">Confirmar y Generar Tiquete</button>
+        
+        <div id="resultado" style="display:none; margin-top:20px;"></div>
+    </div>
+    <script src="scr/tiquete.js"></script>
+</body>
+</html>
